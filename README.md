@@ -82,6 +82,10 @@ docker compose down
 
 MySQL guarda los datos en un volumen local. No uses docker compose down --volumes salvo que quieras borrar deliberadamente la base y todos sus datos.
 
+## Comparar PHP y Rust
+
+La [guía comparativa](COMPARATIVA_PHP_RUST.md) muestra variables, tipos, funciones, colecciones, ciclos, clases/structs, errores y el endpoint GET /api/v1/classrooms en ambos lenguajes.
+
 ## Conectar el cliente
 
 Configura el cliente web o móvil para usar la API de PHP en http://localhost:18080 y Reverb en ws://localhost:18081. La clave de Reverb se encuentra en REVERB_APP_KEY dentro de .env. Para probar Rust, cambia esas direcciones por las que indica el README del repo Rust; ambos backends mostrarán los datos de esta misma base.
